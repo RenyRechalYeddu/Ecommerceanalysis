@@ -1,0 +1,15 @@
+Order_ID,Products,Category,Sales,Profit,Quantity
+1001,Laptop,Electronics,50000,8000,1
+1002,Shoes,Fashion,2500,500,2
+1003,Phone,Electronics,20000,3000,1
+1004,Tshirt,Fashion,1500,300,3
+1005,Headphones,Electronics,3000,600,2
+1006,Watch,Accessories,4500,900,1
+1007,Smartphone,Electronics,25000,500,1
+1008,Jacket,Fashion,6000,1500,2
+1009,Sunglasses,Accessories,2800,600,2
+1010,Keyboard,Electronics,3500,900,1
+1011,Jeans,Fashion,4200,1100,2
+1012,Backpack,Accessories,3200,800,1
+1013,Tablet,Electronics,18000,4000,1
+1014,Sneakers,Fashion,5500,1300,1
